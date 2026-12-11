@@ -1,6 +1,10 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
+  "title": "Morning Sleep Signal Diversity EEG Dataset",
+  "description": "This dataset contains EEG recordings of morning sleep from 16 participants in Oslo, Norway, totaling 97 recordings and about 8 hours of data sampled at 1000 Hz. It was collected to study how EEG signal diversity and Lempel-Ziv complexity vary with sleep stage and aspects of dream experience. The data are a BIDS-formatted conversion of the original Figshare deposit and are part of the Dream EEG and Mentation (DREAM) collection.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Arnfinn Aamodt": {},
     "André Sevenius Nilsen": {},
@@ -12,6 +16,30 @@
     },
     "Johan Frederik Storm": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "Dreams",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
+    },
+    {
+      "term": "signal diversity"
+    },
+    {
+      "term": "Lempel-Ziv complexity"
+    },
+    {
+      "term": "sleep stages"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.22085627.v1",
@@ -32,16 +60,18 @@
       "identifier": "10.3389/fnhum.2022.987714",
       "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3389/fpsyg.2021.655884",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Morning Sleep Signal Diversity EEG Dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "3.50 GB (99 files)"
   ],
@@ -53,27 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "This dataset contains 97 EEG recordings from 16 participants during morning sleep, collected in Oslo, Norway. It supports analyses of how EEG signal diversity and Lempel-Ziv complexity vary with sleep stage and with aspects of dream experience. It is a signal-identical BIDS conversion of a figshare release.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
-      "term": "Dreams",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
-    },
-    {
-      "term": "signal diversity"
-    },
-    {
-      "term": "Lempel-Ziv complexity"
-    }
-  ],
-  "source_hash": "14e7298411be4b13b7d6c746e4eda48ee7542dabcff8b70c619b21267d49c768"
+  "source_hash": "8b3edd5e6a14e7c6277c7106ddf5a86c4f533464c7acd822e740e44977a3797e"
 }
