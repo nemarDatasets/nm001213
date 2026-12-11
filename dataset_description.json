@@ -1,5 +1,5 @@
 {
-  "Name": "aamodt_signal_diversity_morning_sleep",
+  "Name": "Morning Sleep Signal Diversity EEG Dataset",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -15,12 +15,18 @@
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.22085627.v1",
-      "URL": "https://figshare.com/articles/dataset/aamodt_signal_diversity_morning_sleep/22085627"
+      "URL": "https://figshare.com/articles/dataset/aamodt_signal_diversity_morning_sleep/22085627/1",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
-    "https://figshare.com/articles/dataset/aamodt_signal_diversity_morning_sleep/22085627"
+    "https://doi.org/10.3389/fpsyg.2021.655884",
+    "https://doi.org/10.3389/fnhum.2022.987714",
+    "https://figshare.com/articles/dataset/aamodt_signal_diversity_morning_sleep/22085627/1"
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "The studies involving human participants were reviewed and approved by Regional Committees for Medical and Health Research Ethics - South East, Faculty of Medicine, University of Oslo (ref. 2018/1640). The patients/participants provided their written informed consent to participate in this study."
+  ]
 }

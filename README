@@ -1,8 +1,8 @@
-# aamodt_signal_diversity_morning_sleep
+# Morning Sleep Signal Diversity EEG Dataset
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: aamodt_signal_diversity_morning_sleep. This deposit contains 16 participant(s); 97 EEG recording(s); task(s): sleep. Source record: https://figshare.com/articles/dataset/aamodt_signal_diversity_morning_sleep/22085627.
+BIDS (raw) EEG dataset converted from upstream Figshare deposit `aamodt_signal_diversity_morning_sleep`. This deposit contains 16 participant(s); 97 EEG recording(s); task(s): sleep. Source record: https://figshare.com/articles/dataset/aamodt_signal_diversity_morning_sleep/22085627.
 Dream EEG and Mentation (DREAM) data set ---Data set information--- Common name: Aamodt_morning_sleep Full name: (Optional, unwieldly full name) Authors: Aamodt, A., Nilsen, A.S., Thürer, B., Moghadam, F.H., Kauppi, N., Juel, B.E. and Storm, J.F. Location: Oslo, Norway Year: 2020 Set ID: [SET BY DATABASE] Amendment: [SET BY DATABASE] Corresponding author ID: [SET BY DATABASE] Download URL: [SET BY DATABASE] Previous publications: 1) Aamodt, A., Nilsen, A.S., Thürer, B., Moghadam, F.H., Kauppi, N., Juel, B.E. and Storm, J.F. (2021) ‘EEG Signal Diversity Varies With Sleep Stage and Aspects of Dream Experience’, Frontiers in psychology, 12, p. 655884. 2) Aamodt, A., Sevenius Nilsen, A., Markhus, R., Kusztor, A., HasanzadehMoghadam, F., Kauppi, N., Thürer, B., Storm, J.F. and Juel, B.E. (2023) ‘EEG Lempel-Ziv complexity varies with sleep stage, but does not seem to track dream experience’, Frontiers in human neuroscience, 16. Available at: https://doi.org/10.3389/fnhum.2022.987714. Correspondence: Johan F Storm (j.f.storm@medisin.uio.no) ---Metadata--- Key ID: [SET BY DATABASE] Date entered: [SET BY DATABASE] Number of samples: [INFERRED BY DATABASE] Number of subjects: [INFERRED BY DA
 
 This BIDS dataset contains 97 recordings (97 EDF) from 16 subject labels, 8.0 h of data in total (measured from the file headers).
@@ -10,10 +10,11 @@ This BIDS dataset contains 97 recordings (97 EDF) from 16 subject labels, 8.0 h 
 
 ## Citation and contact
 
-Arnfinn Aamodt, André Sevenius Nilsen, Benjamin Thürer, Fatemeh HasanzadehMoghadam, Nils Kauppi, BJØRN JUEL, Johan Frederik Storm. "aamodt_signal_diversity_morning_sleep". https://figshare.com/articles/dataset/aamodt_signal_diversity_morning_sleep/22085627. This deposit is a signal-identical BIDS conversion of that release.
+Arnfinn Aamodt, André Sevenius Nilsen, Benjamin Thürer, Fatemeh HasanzadehMoghadam, Nils Kauppi, BJØRN JUEL, Johan Frederik Storm. "aamodt_signal_diversity_morning_sleep". https://figshare.com/articles/dataset/aamodt_signal_diversity_morning_sleep/22085627. This deposit packages that release into BIDS format.
 
 ## Source
-Upstream record: aamodt_signal_diversity_morning_sleep, https://doi.org/10.6084/m9.figshare.22085627.v1 (CC-BY-4.0), retrieved 2026-12-06.
+Upstream record: aamodt_signal_diversity_morning_sleep, https://doi.org/10.6084/m9.figshare.22085627.v1 (version 1, CC-BY-4.0)
+Associated publications: https://doi.org/10.3389/fpsyg.2021.655884, https://doi.org/10.3389/fnhum.2022.987714, retrieved 2026-12-06.
 Participant count: the upstream record's description states no participant count (its other files or its paper may); the 16 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
 
 ## What was converted
@@ -26,16 +27,16 @@ Files of the upstream record that are not recordings are not part of this deposi
 
 ## Conversion
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 1000.0 Hz.
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with original recordings packaged into BIDS. Sidecar sampling frequency: 1000.0 Hz.
 
 ## Licence and ethics status (2026-12-06)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
+- Ethics approvals recorded in dataset_description.json (from doi:10.3389/fpsyg.2021.655884): The studies involving human participants were reviewed and approved by Regional Committees for Medical and Health Research Ethics - South East, Faculty of Medicine, University of Oslo (ref. 2018/1640). The patients/participants provided their written informed consent to participate in this study.
 
 ## At a glance
 
-- 16 participant(s); 97 EEG recording(s); task(s): sleep; device (sidecar): n/a; sampling 1000.0 Hz (conversion is signal-identical; details in Conversion above).
+- 16 participant(s); 97 EEG recording(s); task(s): sleep; device (sidecar): n/a; sampling 1000.0 Hz (raw recordings packaged into BIDS; details in Conversion above).
 
 ## Licence basis
 
@@ -43,4 +44,4 @@ The Figshare API record states no licence; the licence of this deposit (CC-BY-4.
 
 ## Ethics
 
-No ethics statement was found in the source record or its publication. `EthicsApprovals` is therefore not set in `dataset_description.json`.
+From Aamodt et al. (2021, Frontiers in Psychology, doi:10.3389/fpsyg.2021.655884): The studies involving human participants were reviewed and approved by Regional Committees for Medical and Health Research Ethics - South East, Faculty of Medicine, University of Oslo (ref. 2018/1640). The patients/participants provided their written informed consent to participate in this study.

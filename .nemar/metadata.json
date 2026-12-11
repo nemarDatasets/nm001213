@@ -34,7 +34,7 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "aamodt_signal_diversity_morning_sleep",
+  "title": "Morning Sleep Signal Diversity EEG Dataset",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "resource_type_general": "Dataset",
