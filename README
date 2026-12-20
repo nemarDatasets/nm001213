@@ -34,7 +34,7 @@ The per-recording channel TSVs and sidecars are uniform: each channel TSV contai
 
 ## Events, markers, and acquisition dates
 
-No `*_events.tsv`, marker, or event files are included. The recording sidecars contain no event/marker fields and report zero trigger channels. The 16 subject-level `*_scans.tsv` files list every EDF and use `n/a` for `acq_time`; therefore no exact acquisition dates in `YYYY-MM-DDTHH:MM:SS` format are available in this release. There are no BrainVision `.vhdr` or `.vmrk` files.
+No `*_events.tsv`, marker, or event files are included. The recording sidecars contain no event/marker fields and report zero trigger channels. The 16 subject-level `*_scans.tsv` files list every EDF and use `n/a` for `acq_time`; therefore no exact acquisition dates in `YYYY-MM-DDTHH:MM:SS` format are available in this release.
 
 ## Conversion and provenance
 
@@ -81,7 +81,7 @@ Ethics approval is recorded in `dataset_description.json`: Regional Committees f
 └── sub-16/
 ```
 
-Each listed subject directory contains its matching `sub-XX_scans.tsv` and `eeg/` directory. Each `eeg/` directory contains the subject's `sub-XX_task-sleep[_run-N]_eeg.edf`, matching `.json` sidecar, and matching `_channels.tsv` file. There are no `code/` or `sourcedata/` directories and no session directories. `derivatives/neuralreport/` contains the generated QC report and is not raw input data.
+Each listed subject directory contains its matching `sub-XX_scans.tsv` and `eeg/` directory. Each `eeg/` directory contains the subject's `sub-XX_task-sleep[_run-N]_eeg.edf`, matching `.json` sidecar, and matching `_channels.tsv` file. There are no processing scripts or `sourcedata/` directories and no session directories. `derivatives/neuralreport/` contains the generated QC report and is not raw input data.
 
 ## Citation and license
 

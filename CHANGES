@@ -1,3 +1,6 @@
+1.0.4	2026-12-20
+  - Remove stale README gate-blocker references and synchronize the dataset patch version.
+
 1.0.3	2026-12-20
   - Replaced stale README template text with a factual Gate v3.0 inventory: exact subjects, recording counts, 65-channel composition, 1000.0 Hz sampling, absent events/markers, unavailable acquisition dates, demographics status, and complete directory layout.
   - Added the official NEMAR CC-BY-4.0 publication LICENSE.
