@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Morning Sleep Signal Diversity EEG Dataset",
-  "description": "A BIDS-formatted raw EEG dataset of morning sleep recordings from 16 participants, comprising 97 continuous recordings (about 8 hours) with 64 EEG channels and 1 EMG channel sampled at 1000 Hz. The data were converted from a figshare release and support studies of EEG signal diversity and Lempel-Ziv complexity across sleep stages and dream experience.",
+  "description": "A BIDS-formatted raw EEG dataset of morning sleep recordings from 16 participants, comprising 97 continuous recordings (about 8 hours) acquired with 64 EEG channels and 1 EMG channel at 1000 Hz. It was converted from an upstream Figshare release and supports investigation of EEG signal diversity and Lempel-Ziv complexity across sleep stages and dream experience.",
+  "methods_description": "Continuous sleep EEG was recorded with 64 EEG channels and one EMG channel at a 1000 Hz sampling rate and stored as EDF files. The files were copied from the upstream release without filtering, resampling, or channel removal. Header date and patient fields were anonymised during BIDS conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -83,6 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Continuous EEG was recorded at 1000 Hz with 64 EEG channels and 1 EMG channel during morning sleep, and stored as EDF files. The EDF files were copied from the upstream release without filtering, resampling, or channel removal. Header date and patient fields were anonymised during conversion.",
-  "source_hash": "5e87057e295d4ea743f74490a6228044cc5a4f57b6827b4ae948e9c6e30cf1dd"
+  "source_hash": "a2dec54b58409582efa9d6dd81df4df09c7bd0018fe744c3c38b40161cb65034"
 }
