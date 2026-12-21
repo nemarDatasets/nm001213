@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `Morning Sleep Signal Diversity EEG Dataset`.
+Automated signal quality and feasibility summary for `aamodt_signal_diversity_morning_sleep (figshare:22085627)`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

@@ -1,3 +1,6 @@
+1.0.5	2026-12-21
+  - Align Name and the root README H1 with Figshare 22085627 while preserving its upstream title.
+
 1.0.4	2026-12-20
   - Remove stale README gate-blocker references and synchronize the dataset patch version.
 

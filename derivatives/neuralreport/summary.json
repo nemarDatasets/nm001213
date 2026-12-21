@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-06T03:28:03+00:00",
   "dataset_id": "bids",
-  "dataset_title": "Morning Sleep Signal Diversity EEG Dataset",
+  "dataset_title": "aamodt_signal_diversity_morning_sleep (figshare:22085627)",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",
