@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "aamodt_signal_diversity_morning_sleep (figshare:22085627)",
-  "description": "A BIDS-formatted raw EEG dataset of morning sleep recordings from 16 participants, comprising 97 continuous recordings (about 8 hours in total) acquired with 64 EEG channels and one EMG channel at 1000 Hz. The data originate from studies of EEG signal diversity and Lempel-Ziv complexity across sleep stages and their relation to dream experience.",
-  "methods_description": "Continuous sleep EEG was recorded with 64 EEG channels and 1 EMG channel at a sampling rate of 1000 Hz and stored as EDF files. The files were converted to BIDS without filtering, resampling, or channel removal, and header identifiers were anonymised. Participants gave written informed consent, and the studies were approved by the Regional Committees for Medical and Health Research Ethics, South East Norway.",
+  "description": "A BIDS-formatted raw EEG dataset of morning sleep recordings from 16 participants, comprising 97 continuous recordings (about 8 hours in total) acquired with 64 EEG channels and 1 EMG channel at 1000 Hz. The data come from studies of EEG signal diversity and Lempel-Ziv complexity across sleep stages and their relation to dream experience.",
+  "methods_description": "Continuous EDF recordings were acquired with 64 EEG channels and 1 EMG channel at a 1000 Hz sampling rate during morning sleep. Recordings were converted to BIDS from the upstream Figshare release without filtering, resampling, or channel removal. Header identifiers were anonymised. Participants gave written informed consent, and the studies were approved by the Regional Committees for Medical and Health Research Ethics, South East Norway.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -84,5 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "19ff07000af26a77eccc51fd14411384872cd6e98a3e2c0d047dc7b5a6cab097"
+  "source_hash": "90e47aa431762d27ba3a6bf608d0a020d2d3354af1d4cc1d514ba2f164bfa9c7"
 }
