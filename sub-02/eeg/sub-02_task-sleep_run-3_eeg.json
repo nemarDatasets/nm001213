@@ -1,18 +1,25 @@
 {
-  "TaskName": "sleep",
-  "Manufacturer": "n/a",
-  "PowerLineFrequency": "n/a",
-  "SamplingFrequency": 1000.0,
-  "SoftwareFilters": "n/a",
-  "RecordingDuration": 295.999,
-  "RecordingType": "continuous",
-  "EEGReference": "n/a",
-  "EEGGround": "n/a",
-  "EEGPlacementScheme": "n/a",
-  "EEGChannelCount": 64,
-  "EOGChannelCount": 0,
-  "ECGChannelCount": 0,
-  "EMGChannelCount": 1,
-  "MiscChannelCount": 0,
-  "TriggerChannelCount": 0
+    "TaskName": "sleep",
+    "Manufacturer": "Brain Products",
+    "PowerLineFrequency": "n/a",
+    "SamplingFrequency": 1000.0,
+    "SoftwareFilters": {
+        "HighPass": {
+            "Description": "Fourth-order Butterworth high-pass filter, 0.1 Hz (as stated in the EDF prefiltering field)",
+            "CutoffFrequency": 0.1,
+            "Order": 4
+        }
+    },
+    "RecordingDuration": 295.999,
+    "RecordingType": "continuous",
+    "EEGReference": "common average (re-referenced by the data authors; recorded against an electrode placed medially on the forehead)",
+    "EEGGround": "placed medially on the forehead",
+    "EEGPlacementScheme": "n/a",
+    "EEGChannelCount": 62,
+    "EOGChannelCount": 2,
+    "ECGChannelCount": 0,
+    "EMGChannelCount": 1,
+    "MiscChannelCount": 0,
+    "TriggerChannelCount": 0,
+    "ManufacturersModelName": "BrainAmp DC"
 }
