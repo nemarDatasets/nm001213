@@ -1,11 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "aamodt_signal_diversity_morning_sleep (figshare:22085627)",
-  "description": "A BIDS-formatted raw EEG dataset of morning sleep recordings from 16 participants, comprising 97 continuous recordings (about 8 hours in total) acquired with 64 EEG channels and 1 EMG channel at 1000 Hz. The data come from studies of EEG signal diversity and Lempel-Ziv complexity across sleep stages and their relation to dream experience.",
-  "methods_description": "Continuous EDF recordings were acquired with 64 EEG channels and 1 EMG channel at a 1000 Hz sampling rate during morning sleep. Recordings were converted to BIDS from the upstream Figshare release without filtering, resampling, or channel removal. Header identifiers were anonymised. Participants gave written informed consent, and the studies were approved by the Regional Committees for Medical and Health Research Ethics, South East Norway.",
+  "title": "aamodt_signal_diversity_morning_sleep",
+  "description": "This derivative EEG dataset contains 97 continuous sleep recordings from 16 participants, totaling about 8 hours, collected in the morning after a night of sleep deprivation. Each recording ends with an awakening and a request for a dream report. It was released to study how EEG signal diversity varies across sleep stages and aspects of dream experience. Recordings were re-referenced to a common average and high-pass filtered at 0.1 Hz by the original authors, then converted to BIDS.",
+  "methods_description": "62-channel EEG, 2 EOG channels and 1 bipolar chin EMG channel were recorded at 1000 Hz. Each recording is one sleep trial ending with an awakening and a dream report. The released data were common-average re-referenced, zero-centred, and high-pass filtered at 0.1 Hz (fourth-order Butterworth) by the data authors. EDF headers were anonymised during BIDS conversion.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Arnfinn Aamodt": {},
     "André Sevenius Nilsen": {},
@@ -35,10 +35,14 @@
       "term": "signal diversity"
     },
     {
-      "term": "Lempel-Ziv complexity"
+      "term": "Sleep Deprivation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012892"
     },
     {
-      "term": "morning sleep"
+      "term": "Polysomnography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
     }
   ],
   "related_identifiers": [
@@ -60,7 +64,7 @@
     {
       "identifier": "10.3389/fnhum.2022.987714",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.3389/fpsyg.2021.655884",
@@ -84,5 +88,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "90e47aa431762d27ba3a6bf608d0a020d2d3354af1d4cc1d514ba2f164bfa9c7"
+  "source_hash": "9b39e756f9c17beae54ddb65cf74f8d21628f42531203e2581a155e0696f32f3"
 }
