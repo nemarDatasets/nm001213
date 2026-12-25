@@ -90,4 +90,4 @@ Each listed subject directory contains its matching `sub-XX_scans.tsv` and `eeg/
 
 ## Citation and license
 
-Please cite the upstream data release and the associated publications listed above. This dataset is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the NEMAR publication text is in `LICENSE`. The SPDX License List 3.27.0 text for the same license is in `LICENSE.txt`.
+Please cite the upstream data release and the associated publications listed above. This dataset is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). `LICENSE` contains the [SPDX License List 3.27.0 text](https://github.com/spdx/license-list-data/blob/v3.27.0/text/CC-BY-4.0.txt). `LICENSE.txt` contains NEMAR’s publication text for the same license.
