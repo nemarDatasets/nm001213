@@ -1,3 +1,8 @@
+1.0.8	2026-12-25
+	- Document Figshare version 1 (10.6084/m9.figshare.22085627.v1), trial coverage and EDF padding in README.md.
+	- Keep the full NeuralReport directory in regular Git and include the SPDX 3.27.0 CC BY 4.0 text alongside the NEMAR license.
+	- Recording files and signal samples are unchanged.
+
 1.0.7	2026-12-22
 	- Channel types corrected in all 97 recordings: VEOGu and VEOGl are EOG, not EEG (62 EEG, 2 EOG, 1 EMG); sidecar channel counts updated to match.
 	- DatasetType set to derivative and GeneratedBy added: the data authors re-referenced to a common average, zero-centred and high-pass filtered (0.1 Hz) the released files. Reference, filter and amplifier recorded in the sidecars.
