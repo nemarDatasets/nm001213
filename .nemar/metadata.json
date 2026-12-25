@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "aamodt_signal_diversity_morning_sleep",
-  "description": "A BIDS derivative of 97 morning sleep EEG recordings from 16 participants, taken from a Figshare release. Participants slept after a night of sleep deprivation. Each trial ran from permission to fall asleep until an awakening for a dream report. The recordings were originally used to study how EEG signal diversity varies with sleep stage and dream experience. Signals were common-average re-referenced and high-pass filtered at 0.1 Hz by the original authors.",
-  "methods_description": "Each recording has 65 channels sampled at 1000 Hz: 62 EEG, 2 EOG and 1 bipolar chin EMG. Signals were common-average re-referenced, zero-centred and high-pass filtered at 0.1 Hz (fourth-order Butterworth) by the data authors before release. Trials ran from permission to fall asleep until an awakening for a dream report. The NEMAR conversion renamed the EDF files to BIDS and anonymised the headers, leaving the signal samples unchanged.",
+  "description": "A BIDS derivative of 97 morning sleep EEG trials from 16 participants, recorded after a night of sleep deprivation. Each trial runs from permission to fall asleep until an awakening for a dream report. The recordings were used to study how EEG signal diversity varies with sleep stage and dream experience. They were re-referenced to a common average and high-pass filtered by the original authors before release.",
+  "methods_description": "High-density EEG (62 channels), 2 EOG channels and 1 bipolar chin EMG channel were recorded at 1000 Hz. The original authors re-referenced the signals to a common average, zero-centred them and applied a fourth-order Butterworth 0.1 Hz high-pass filter. Trials were stored as EDF files and converted to BIDS with header anonymisation and no further filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -87,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "cdcf53ce638e72b69e98c6b354b52695ce74ffa0ccac08a5a491714d2512ce7c"
+  "source_hash": "265bc7f2ca91fe69c2a858b360a35135506cc4dbd580ea0e90540afe58778ba9"
 }
