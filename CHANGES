@@ -1,3 +1,6 @@
+1.0.9	2026-12-25
+	- Move the SPDX CC BY 4.0 text to LICENSE.txt for BIDS compatibility and update README.md.
+
 1.0.8	2026-12-25
 	- Document Figshare version 1 (10.6084/m9.figshare.22085627.v1), trial coverage and EDF padding in README.md.
 	- Keep the full NeuralReport directory in regular Git and include the SPDX 3.27.0 CC BY 4.0 text alongside the NEMAR license.

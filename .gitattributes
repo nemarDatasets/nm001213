@@ -8,4 +8,4 @@ README annex.largefiles=nothing
 CHANGES annex.largefiles=nothing
 LICENSE annex.largefiles=nothing
 derivatives/neuralreport/** annex.largefiles=nothing
-LICENSES/** annex.largefiles=nothing
+LICENSE.txt annex.largefiles=nothing
