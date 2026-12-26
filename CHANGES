@@ -1,3 +1,6 @@
+1.0.1	2026-12-26
+	- Replaced root LICENSE with the exact SPDX 3.27.0 CC-BY-4.0 text from LICENSE.txt and removed the duplicate LICENSE.txt.
+
 1.0.0	2026-12-25
 	- Prepare the first public release of the BIDS derivative of Figshare version 1 (10.6084/m9.figshare.22085627.v1).
 	- Provide the CC BY 4.0 license as the NEMAR publication text in LICENSE and the SPDX License List 3.27.0 text in LICENSE.txt.
