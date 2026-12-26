@@ -57,7 +57,6 @@ Ethics approval, quoted from Aamodt et al. (2021) and recorded in `dataset_descr
 .
 ├── CHANGES
 ├── LICENSE
-├── LICENSE.txt
 ├── README.md
 ├── dataset_description.json
 ├── participants.json
@@ -90,4 +89,4 @@ Each listed subject directory contains its matching `sub-XX_scans.tsv` and `eeg/
 
 ## Citation and license
 
-Please cite the upstream data release and the associated publications listed above. This dataset is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). `LICENSE` contains NEMAR’s publication text for this license. `LICENSE.txt` contains the [SPDX License List 3.27.0 text](https://github.com/spdx/license-list-data/blob/v3.27.0/text/CC-BY-4.0.txt) of the same license.
+Please cite the upstream data release and the associated publications listed above. This dataset is distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). `LICENSE` contains NEMAR’s publication text for this license.

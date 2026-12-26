@@ -1,3 +1,8 @@
+1.0.2	2026-12-26
+	- LICENSE now holds the NEMAR publication text of CC BY 4.0, replacing the SPDX text added in 1.0.1.
+	- Updated README.md, which still described the removed LICENSE.txt.
+	- No recordings changed.
+
 1.0.1	2026-12-26
 	- Replaced root LICENSE with the exact SPDX 3.27.0 CC-BY-4.0 text from LICENSE.txt and removed the duplicate LICENSE.txt.
 
