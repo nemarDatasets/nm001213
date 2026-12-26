@@ -5,11 +5,11 @@
   "License": "CC-BY-4.0",
   "Authors": [
     "Arnfinn Aamodt",
-    "Andr\u00e9 Sevenius Nilsen",
-    "Benjamin Th\u00fcrer",
+    "André Sevenius Nilsen",
+    "Benjamin Thürer",
     "Fatemeh HasanzadehMoghadam",
     "Nils Kauppi",
-    "BJ\u00d8RN JUEL",
+    "BJØRN JUEL",
     "Johan Frederik Storm"
   ],
   "GeneratedBy": [
@@ -38,5 +38,6 @@
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [
     "The studies involving human participants were reviewed and approved by Regional Committees for Medical and Health Research Ethics - South East, Faculty of Medicine, University of Oslo (ref. 2018/1640). The patients/participants provided their written informed consent to participate in this study."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001213"
 }
