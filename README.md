@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001213-blue)](https://doi.org/10.82901/nemar.nm001213)
+
 # aamodt_signal_diversity_morning_sleep
 
 This BIDS derivative contains all 97 morning sleep EEG trials from 16 participants in the Figshare release. The authors re-referenced and filtered the signals before release. The study examined how EEG signal diversity varied with sleep stage and dream experience after a night of sleep deprivation.
