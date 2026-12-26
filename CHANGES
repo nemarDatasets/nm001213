@@ -1,6 +1,6 @@
 1.0.0	2026-12-25
 	- Prepare the first public release of the BIDS derivative of Figshare version 1 (10.6084/m9.figshare.22085627.v1).
-	- Use the SPDX License List 3.27.0 CC BY 4.0 text in LICENSE and retain the NEMAR publication text in LICENSE.txt.
+	- Provide the CC BY 4.0 license as the NEMAR publication text in LICENSE and the SPDX License List 3.27.0 text in LICENSE.txt.
 	- Verify the headers and annotations of all 97 EDFs. No recordings changed.
 	- The earlier version numbers below identify private drafts of this release.
 
