@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "aamodt_signal_diversity_morning_sleep",
-  "description": "This BIDS derivative contains 97 morning sleep EEG recordings from 16 participants, collected after a night of sleep deprivation. Recordings were made with 62 EEG channels, 2 EOG channels and 1 EMG channel at 1000 Hz, and were common-average re-referenced and high-pass filtered by the original authors. The data were used to study how EEG signal diversity varies with sleep stage and dream experience.",
-  "methods_description": "Each trial ran from permission to fall asleep until an awakening for a dream report. EEG was recorded with 62 channels plus 2 EOG and 1 bipolar chin EMG channel at 1000 Hz. The released signals were common-average re-referenced, zero-centred and high-pass filtered at 0.1 Hz (fourth-order Butterworth). They were converted to BIDS with anonymised EDF headers.",
+  "description": "This BIDS derivative contains 97 morning sleep EEG recordings from 16 participants, collected after a night of sleep deprivation. Recordings include 62 EEG channels, 2 EOG channels and 1 chin EMG channel sampled at 1000 Hz. Each trial runs from permission to fall asleep until an awakening for a dream report. The data were used to study how EEG signal diversity varies with sleep stage and dream experience.",
+  "methods_description": "Continuous EEG (62 channels), bipolar chin EMG and vertical EOG were recorded at 1000 Hz during morning sleep trials after sleep deprivation. Each trial ran from permission to fall asleep until an awakening for a dream report. The authors common-average re-referenced the signals, zero-centred them and applied a 0.1 Hz fourth-order Butterworth high-pass filter before release. NEMAR converted the EDF files to BIDS and anonymised the headers.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,23 +22,21 @@
       "term": "EEG"
     },
     {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+      "term": "sleep"
     },
     {
-      "term": "Dreams",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
+      "term": "dreaming"
     },
     {
       "term": "signal diversity"
     },
     {
-      "term": "sleep deprivation"
+      "term": "Sleep Deprivation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012892"
     },
     {
-      "term": "Lempel-Ziv complexity"
+      "term": "polysomnography"
     }
   ],
   "related_identifiers": [
@@ -84,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "702f51b00ab6add9f8ad278a0b25328d31247372e3a911a2a5ebf7d853c2142f"
+  "source_hash": "d2dddb56f3cff061bc53a7c2fa695e06f8a6dfa365f4cbe58044d468a2692cfe"
 }
